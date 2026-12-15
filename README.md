@@ -4,8 +4,8 @@ Landing page for *The AGI Chronicles* by Kevin Roose (FSG, October 6, 2026).
 Static site, deployed on GitHub Pages.
 
 - **Live:** https://kbroose.github.io/agichronicles/
-- Design mirrors the book jacket: black ground, Newsreader serif, iridescent
-  prism gradient, chromatic-aberration ghosting on display type.
+- Design mirrors the book jacket: black ground, Libre Caslon, iridescent
+  prism gradient (hero title only), chromatic-aberration ghosting on display type.
 - Contact form posts to the Cloudflare Worker at
   `kevinroose-form.kbroose.workers.dev` (same worker as kevinroose.com), so no
   email address appears anywhere in this repo or on the site.
